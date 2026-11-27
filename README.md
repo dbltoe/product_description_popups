@@ -97,7 +97,12 @@ In **Modules > Plugin Manager**, select the plugin and click **Uninstall**. Your
 
 Ask in the Zen Cart forum support thread (https://www.zen-cart.com/threads/207083?page=1#post-1344943), or open an issue on GitHub (https://github.com/dbltoe/product_description_popups).
 
-Was this plugin helpful? Donate to the Zen Cart Project (https://www.zen-cart.com/content.php/6-donate).
+## Donations
+
+This plugin is free. If it has saved you time or money, a donation is always welcome.
+
+- Donate to JEANDRET, who maintains this plugin: https://myzencartzone.com/index.php?main_page=page&id=215
+- Donate to Zen Cart, the free, open-source software this plugin runs on: https://www.zen-cart.com/donate
 
 ## Changelog
 
