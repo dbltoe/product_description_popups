@@ -1,6 +1,6 @@
 # Product Description Pop-Ups
 
-Version 2.0.1 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
+Version 2.0.1 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Brings back the editor's "open this link in a pop-up window" choice that went away with CKEditor 4, for the links you pick.
 

@@ -53,7 +53,7 @@ return [
         . 'Adds an "Open in Pop-Up Window" choice to the CKEditor 5 and TinyMCE link dialogs; no core files are changed.'
         . $pdpLinks,
     // plugin_control.author is varchar(64).
-    'pluginAuthor' => 'My Zen Cart Host (dbltoe)',
+    'pluginAuthor' => 'myZenCartZone.com (dbltoe)',
     // ID from the Zen Cart Plugins Library -- the number after "vb" in
     // https://www.zen-cart.com/plugins/product-description-pop-up-vb2427
     // On 1.5.8/2.0/2.1 it is stored only when Plugin Manager first sees the plugin,
