@@ -1,6 +1,6 @@
 # Product Description Pop-Ups
 
-Version 2.0.1 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 2.0.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Brings back the editor's "open this link in a pop-up window" choice that went away with CKEditor 4, for the links you pick.
 
@@ -36,7 +36,7 @@ Once it's installed, a superuser can open this guide from the **ReadMe** button 
 
 ## Upgrading from v2.0.0
 
-Upload the `v2.0.1` folder beside the old one in `zc_plugins/ProductDescriptionPopup` and click **Upgrade** in **Modules > Plugin Manager**. Links you already marked keep working.
+Upload the `v2.0.2` folder beside the old one in `zc_plugins/ProductDescriptionPopup` and click **Upgrade** in **Modules > Plugin Manager**. Links you already marked keep working.
 
 ## Upgrading from v1
 
@@ -68,7 +68,7 @@ Links you already marked with `class="image-popup"` keep working without any cha
 The window opens 40 pixels from the right edge of the screen and 100 pixels from the top. To change that, copy
 
 ```
-zc_plugins/ProductDescriptionPopup/v2.0.1/catalog/includes/templates/default/jscript/product_description_popup.js
+zc_plugins/ProductDescriptionPopup/v2.0.2/catalog/includes/templates/default/jscript/product_description_popup.js
 ```
 
 into your template's `includes/templates/YOUR_TEMPLATE/jscript/` folder and edit the settings at the top of your copy. The plugin uses your copy when there is one. Keep the file name.

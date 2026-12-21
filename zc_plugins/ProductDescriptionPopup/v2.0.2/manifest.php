@@ -44,7 +44,7 @@ $pdpLinks =
     . '</div>';
 
 return [
-    'pluginVersion' => 'v2.0.1',
+    'pluginVersion' => 'v2.0.2',
     'pluginName' => 'Product Description Pop-Ups',
     'pluginDescription' =>
         'Brings back the editor\'s "open this link in a pop-up window" choice that went away with CKEditor 4. '
@@ -59,7 +59,7 @@ return [
     // On 1.5.8/2.0/2.1 it is stored only when Plugin Manager first sees the plugin,
     // so it has to be right in the first encapsulated release.
     'pluginId' => 2427,
-    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.1.0', 'v2.2.0', 'v2.3.0', 'v3.0.0'],
+    'zcVersions' => ['v1.5.8', 'v2.0.0', 'v2.0.1', 'v2.0.2', 'v2.1.0', 'v2.1.1', 'v2.2.0', 'v2.2.1', 'v2.2.2', 'v2.2.3', 'v2.3.0', 'v3.0.0'],
     'changelog' => 'changelog.txt',
     'github_repo' => $pdpGithubUrl,
     'pluginGroups' => [],

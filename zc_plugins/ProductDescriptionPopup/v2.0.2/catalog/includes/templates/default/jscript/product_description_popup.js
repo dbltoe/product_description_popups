@@ -1,5 +1,5 @@
 /**
- * Product Description Pop-Ups v2.0.1
+ * Product Description Pop-Ups v2.0.2
  *
  * Opens a link in a small pop-up window when the store owner has marked that
  * one link with class="image-popup" -- the editor's "Open in Pop-Up Window"
